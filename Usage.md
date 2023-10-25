@@ -1,5 +1,3 @@
-## Usage
-
 **1. Create an External Applet:**
    - **Applet Type:** Select URL.
    - **URL:** Specify the website URL. It must be a `Summary Boxes` website. You can use: https://just-bax.github.io/summary-boxes
